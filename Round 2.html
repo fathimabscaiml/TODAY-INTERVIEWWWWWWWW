@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>JS Demo</title>
+</head>
+<body>
+  <h1 id="title">JS Demo</h1>
+  <button id="demoButton">Run Demo</button>
+  <pre id="output"></pre>
+
+  <script>
+    var x = 10;
+    let y = 20;
+    const z = 30;
+    const intValue = 40;
+
+    const button = document.getElementById('demoButton');
+    const output = document.getElementById('output');
+
+    button.addEventListener('click', function() {
+      output.textContent =
+        'var x = ' + x + '\\n' +
+        'let y = ' + y + '\\n' +
+        'const z = ' + z + '\\n' +
+        'const intValue = ' + intValue + '\\n\\n' +
+        '5 == \"5\" => ' + (5 == '5') + '\\n' +
+        '5 === \"5\" => ' + (5 === '5') + '\\n';
+
+      const title = document.getElementById('title');
+      title.textContent = 'DOM example with JS';
+      title.style.color = 'green';
+    });
+  </script>
+</body>
+</html>
